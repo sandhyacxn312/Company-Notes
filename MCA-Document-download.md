@@ -1,7 +1,7 @@
 
 ## MCA Document Process 
 
-### We have basically two flow - 
+### Type of downloading document  - 
  - Event based - every month, MCA gives us the LEs list which are newly incorporated and stuck off means shutdown(deadpooled).
  - Usage based - Every 2 hr, we are checking how many unique LEs are visited on our platform.
 
@@ -32,3 +32,16 @@
 
 - We are capturing the frontend logs, from where we can get the uniquely visited LEs logs.
 - In this logs, the LE's Id will be present and now we have to send LE's id to Fetcher for fetching and downloading the documents.
+
+### EVENT BASED 
+
+- In event based, every month 
+
+
+
+
+**MCA/v2**
+----------------
+**MCA/v3**
+_________________
+
