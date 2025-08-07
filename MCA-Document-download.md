@@ -32,6 +32,7 @@
 
 - We are capturing the frontend logs, from where we can get the uniquely visited LEs logs.
 - In this logs, the LE's Id will be present and now we have to send LE's id to Fetcher for fetching and downloading the documents.
+- SF(statutoryfilings) is basically contains the `documentCode`, `tracxn url` and `dowload url`.
 
 ### EVENT BASED 
 
